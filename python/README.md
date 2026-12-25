@@ -32,11 +32,9 @@ conda activate fastseg
 
 ### Pretrained Weights
 
-Pretrained `graphe-def`, `hdf5`, `onnx`, `pth`, and `tflite` models can be downloaded from this [Google Drive Link](https://drive.google.com/file/d/1AKgyCZX04Tm9ecXIaOBvi-8yTGcMmMkz/view?usp=sharing) and unzipped under models or unzipped with the following commands.
+Pretrained `graphe-def`, `hdf5`, `onnx`, `pth`, and `tflite` models are in [models.zip](../../../releases/latest/download/models.zip) of the latest GitHub release. Download it into this folder, then unzip it.
 
 ```shell
-pip install gdown
-gdown 1OAWQeI6XmOu_g2aTygCHet6DEVjy0bqy
 unzip models.zip
 rm models.zip
 ```
