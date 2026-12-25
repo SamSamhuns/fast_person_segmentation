@@ -3,18 +3,18 @@
 
 if [[ "$OSTYPE" == "linux-gnu"* ]]; then
   echo "darwin system conda install starting for GPU mode"
-  yes | conda create -n fastseg python=3.7
+  yes | conda create -n fastseg python=3.11
   eval "$(conda shell.bash hook)"
   conda activate fastseg
   yes | pip install -r requirements.txt
 elif [[ "$OSTYPE" == "darwin"* ]]; then
   echo "darwin system conda install starting (Only avai in CPU)"
-  yes | conda create -n fastseg python=3.7
+  yes | conda create -n fastseg python=3.11
   eval "$(conda shell.bash hook)"
   conda activate fastseg
   yes | pip install -r requirements.txt
 elif [[ "$OSTYPE" == "cygwin" ]]; then
-  yes | conda create -n fastseg python=3.7
+  yes | conda create -n fastseg python=3.11
   eval "$(conda shell.bash hook)"
   conda activate fastseg
   yes | pip install -r requirements.txt

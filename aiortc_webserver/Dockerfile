@@ -1,4 +1,4 @@
-FROM python:3.10-slim
+FROM python:3.11-slim
 
 # Set non-interactive mode for APT to prevent prompts during package installation
 ENV DEBIAN_FRONTEND=noninteractive

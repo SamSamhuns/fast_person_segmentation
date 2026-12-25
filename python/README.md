@@ -43,7 +43,7 @@ rm models.zip
 
 ### Inference with different models
 
-Tested with python 3.7, 3.8, 3.9
+Tested with python 3.11
 
 Use `-h` to get all possible arguments. It is recommended to use the `--mt` flag for multi-threading to speed inference and build `Tensorflow` locally with AVX and FMA enabled.
 
@@ -109,7 +109,7 @@ To use the model in mobile phones, it is important to include lots of **portrait
 
 ### Running Training and evaluation
 
-Tested with python 3.7
+Tested with python 3.11
 
 Download the **dataset** from the link above and put them in **data** folder. Then run the scripts in the **following order**:
 
