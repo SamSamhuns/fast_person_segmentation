@@ -2,10 +2,10 @@
 
 -   [python](python)
 -   [cpp](cpp)
--   [flask_webserver](flask_webserver)
+-   [webserver](webserver)
+    -   Dockerized aiortc web-server
     -   Dockerized flask web-server with socketio
     -   Local flask web-server
--   [aiortc_webserver](aiortc_webserver)
 
 
 ![Portrait Segmentation](python/media/readme_images/portrait_segmentation.gif)
